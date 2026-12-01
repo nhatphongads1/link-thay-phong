@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thầy Phong · Link</title>
+<meta name="description" content="App, công cụ AI và hướng dẫn Thầy Phong dùng mỗi ngày cho quý thầy cô.">
+<meta property="og:title" content="Thầy Phong · AI cho quý thầy cô">
+<meta property="og:description" content="App, công cụ AI và hướng dẫn Thầy Phong dùng mỗi ngày.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap">
+<style>
+:root{--xanh:#1E5BD8;--xanh2:#3B7BFF;--dam:#0F3A99;--nhat:#EAF1FF;--chu:#0F1B33;--phu:#56627A;--vien:#DCE4F2;--nen:#F4F7FC}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Be Vietnam Pro",system-ui,sans-serif;color:var(--chu);background:linear-gradient(180deg,#0F3A99 0,#1E5BD8 210px,var(--nen) 210px);min-height:100vh}
+main{max-width:560px;margin:0 auto;padding:28px 16px 40px}
+.dau{text-align:center;color:#fff}
+.anh-dai-dien{width:92px;height:92px;border-radius:50%;margin:0 auto 12px;background:#fff;color:var(--xanh);display:grid;place-items:center;font-weight:900;font-size:40px;box-shadow:0 10px 30px rgba(0,0,0,.25);border:4px solid rgba(255,255,255,.6)}
+h1{font-size:26px;font-weight:900}
+.mo-ta{font-size:14px;opacity:.92;margin:6px auto 14px;max-width:420px;line-height:1.5}
+.mxh{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.mxh a{color:#fff;text-decoration:none;font-size:13px;font-weight:600;padding:7px 13px;border-radius:99px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3)}
+.mxh a:hover{background:rgba(255,255,255,.26)}
+section{margin-top:26px}
+h2{font-size:13px;font-weight:800;color:var(--phu);text-transform:uppercase;letter-spacing:.8px;margin:0 4px 10px}
+.nut{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--vien);border-radius:16px;padding:14px 16px;margin-bottom:10px;text-decoration:none;color:inherit;box-shadow:0 4px 14px rgba(15,27,51,.05);transition:transform .15s,box-shadow .15s,border-color .15s}
+.nut:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(15,27,51,.1);border-color:#B8CCF5}
+.nut:focus-visible{outline:3px solid #9DB8F2;outline-offset:2px}
+.ic{width:46px;height:46px;border-radius:12px;background:var(--nhat);display:grid;place-items:center;font-size:23px;flex:none}
+.chu{flex:1;min-width:0}
+.chu b{display:block;font-size:16px;font-weight:800}
+.chu span{display:block;font-size:13px;color:var(--phu);line-height:1.45;margin-top:2px}
+.nhan{font-size:10.5px;font-weight:800;color:#9A6B00;background:#FFF4D6;border-radius:99px;padding:3px 8px;white-space:nowrap;flex:none}
+.mui{color:#9AA6BD;font-size:20px;flex:none}
+.ghi-chu{margin-top:28px;font-size:12.5px;color:var(--phu);line-height:1.6;text-align:center;background:#fff;border:1px dashed var(--vien);border-radius:14px;padding:12px 14px}
+footer{text-align:center;font-size:12px;color:#8A94A8;margin-top:18px}
+</style>
+</head>
+<body>
+<main>
+  <header class="dau">
+    <div class="anh-dai-dien" aria-hidden="true">P</div>
+    <h1 id="ten">Thầy Phong</h1>
+    <p class="mo-ta" id="moTa"></p>
+    <nav class="mxh" id="mxh" aria-label="Mạng xã hội"></nav>
+  </header>
+  <div id="nhom"></div>
+  <p class="ghi-chu" id="ghiChu" hidden>Một số nút có nhãn <b>“Link giới thiệu”</b>: khi bạn mua qua link này, Thầy có thể nhận một khoản hoa hồng nhỏ từ hãng — <b>bạn không mất thêm phí</b>. Thầy chỉ giới thiệu công cụ Thầy đã dùng thật.</p>
+  <footer>Trang do Nhật Phong tự làm</footer>
+</main>
+<script src="lien-ket.js"></script>
+<script>
+(function () {
+  var D = window.LIEN_KET, coGT = false;
+  function el(t, c, txt) { var e = document.createElement(t); if (c) e.className = c; if (txt != null) e.textContent = txt; return e; }
+  document.getElementById("ten").textContent = D.ten; document.getElementById("moTa").textContent = D.mo_ta;
+  var mx = document.getElementById("mxh");
+  D.mang_xa_hoi.forEach(function (m) { var a = el("a", "", m.ten); a.href = m.url; a.target = "_blank"; a.rel = "noopener"; mx.appendChild(a); });
+  var box = document.getElementById("nhom");
+  D.nhom.forEach(function (n) {
+    var ds = n.ds.filter(function (x) { return x.hien !== false; }); if (!ds.length) return;
+    var s = el("section"); s.appendChild(el("h2", "", n.ten));
+    ds.forEach(function (x) {
+      var a = el("a", "nut"); a.href = x.url; a.target = "_blank"; a.rel = x.gioi_thieu ? "noopener sponsored" : "noopener";
+      a.appendChild(el("span", "ic", x.icon || "🔗"));
+      var c = el("span", "chu"); c.appendChild(el("b", "", x.ten)); if (x.mo_ta) c.appendChild(el("span", "", x.mo_ta)); a.appendChild(c);
+      if (x.gioi_thieu) { coGT = true; a.appendChild(el("span", "nhan", "Link giới thiệu")); }
+      a.appendChild(el("span", "mui", "›")); s.appendChild(a);
+    });
+    box.appendChild(s);
+  });
+  document.getElementById("ghiChu").hidden = !coGT;
+})();
+</script>
+</body>
+</html>

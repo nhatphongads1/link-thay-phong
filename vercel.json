@@ -1,0 +1,6 @@
+{
+  "cleanUrls": false,
+  "rewrites": [
+    { "source": "/:ma([a-z0-9-]+)", "destination": "/di.html" }
+  ]
+}

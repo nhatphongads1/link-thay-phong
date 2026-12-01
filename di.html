@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Đang chuyển…</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F4F7FC;font-family:system-ui,sans-serif;color:#56627A;font-size:15px}a{color:#1E5BD8}</style>
+</head>
+<body>
+<p id="tb">Đang chuyển tới trang… <a href="/">Về trang chính</a></p>
+<script src="/lien-ket.js"></script>
+<script>
+(function () {
+  var ma = (new URLSearchParams(location.search).get("ma") || location.pathname.replace(/^\/+|\/+$/g, "")).toLowerCase(), dich = null;
+  (window.LIEN_KET.nhom || []).forEach(function (n) { n.ds.forEach(function (x) { if (x.ma === ma && x.hien !== false) dich = x.url; }); });
+  if (dich) location.replace(dich);
+  else document.getElementById("tb").innerHTML = 'Không có link "' + ma.replace(/[<>&"]/g, "") + '". <a href="/">Xem tất cả link của Thầy Phong</a>';
+})();
+</script>
+</body>
+</html>

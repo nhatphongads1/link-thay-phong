@@ -1,0 +1,47 @@
+/* DANH SÁCH LIÊN KẾT — sửa ở đây là trang tự đổi.
+   Mỗi dòng:
+     ma        : đuôi link ngắn → link-thay-phong.vercel.app/<ma>  (chữ thường, không dấu)
+     ten, mo_ta: chữ hiện trên nút
+     url       : link đi tới. Khi anh có LINK GIỚI THIỆU (affiliate) thì dán vào đây thay link gốc.
+     gioi_thieu: true khi url là link giới thiệu (hiện nhãn "Link giới thiệu")
+     hien      : false = tạm ẩn (công cụ chưa dùng thử / chưa duyệt)
+*/
+window.LIEN_KET = {
+  ten: "Thầy Phong",
+  mo_ta: "AI cho quý thầy cô · App, công cụ và hướng dẫn Thầy dùng mỗi ngày",
+  mang_xa_hoi: [
+    { ten: "Facebook", url: "https://www.facebook.com/truongng.nhatphong/" },
+    { ten: "TikTok", url: "https://www.tiktok.com/@nhatphong.lifeflow" },
+    { ten: "YouTube", url: "https://www.youtube.com/channel/UClFNpnhKqdDVaJ-xwKxAbTA" },
+    { ten: "Nhóm Zalo", url: "https://zalo.me/g/bpdaphoeyvvg4xaaafax" }
+  ],
+  nhom: [
+    {
+      ten: "App Thầy tự làm",
+      ds: [
+        { ma: "poster", ten: "Studio Poster Sản Phẩm", mo_ta: "1 ảnh sản phẩm → 10 poster bán hàng", url: "https://studio-poster-san-pham.vercel.app", icon: "🛍️" },
+        { ma: "anh", ten: "Studio Ảnh Thương Hiệu", mo_ta: "Ảnh có tiêu đề đẹp cho bài đăng", url: "https://studio-anh-thuong-hieu.vercel.app", icon: "🖼️" },
+        { ma: "thiep", ten: "Studio Thiệp Mời", mo_ta: "Thiệp mời sự kiện có ảnh khách mời", url: "https://studio-thiep-moi.vercel.app", icon: "💌" },
+        { ma: "cong-ai", ten: "Cổng AI Thầy Phong", mo_ta: "Tất cả app AI cho giáo viên", url: "https://cong-ai-thay-phong.vercel.app", icon: "🚪" }
+      ]
+    },
+    {
+      ten: "Công cụ AI Thầy dùng",
+      ds: [
+        { ma: "heygen", ten: "HeyGen", mo_ta: "Avatar AI nói tiếng Việt, làm video không cần quay", url: "https://www.heygen.com", gioi_thieu: false, icon: "🎬" },
+        { ma: "capcut", ten: "CapCut", mo_ta: "Dựng video, phụ đề tự động", url: "https://www.capcut.com", gioi_thieu: false, icon: "✂️" },
+        { ma: "elevenlabs", ten: "ElevenLabs", mo_ta: "Giọng đọc AI tự nhiên", url: "https://elevenlabs.io", gioi_thieu: false, icon: "🎙️" },
+        { ma: "canva", ten: "Canva", mo_ta: "Thiết kế slide, ảnh, poster", url: "https://www.canva.com", gioi_thieu: false, icon: "🎨" }
+      ]
+    },
+    {
+      ten: "Công cụ AI mới (Thầy đang dùng thử)",
+      ds: [
+        { ma: "vidseries", ten: "Vidseries", mo_ta: "Tự làm video ngắn AI cho mạng xã hội", url: "https://vidseries.com", gioi_thieu: false, hien: false, icon: "📱" },
+        { ma: "reelforge", ten: "ReelForge AI", mo_ta: "Video ngắn từ chủ đề/kịch bản, có giọng + phụ đề", url: "https://reelforgeai.io", gioi_thieu: false, hien: false, icon: "🎞️" },
+        { ma: "eziclip", ten: "Eziclip", mo_ta: "Trình dựng video cho AI agent", url: "https://www.eziclip.com", gioi_thieu: false, hien: false, icon: "🤖" },
+        { ma: "makebook", ten: "Makebook", mo_ta: "Viết và xuất bản ebook bằng AI", url: "https://www.makebook.fr", gioi_thieu: false, hien: false, icon: "📘" }
+      ]
+    }
+  ]
+};
