@@ -37,10 +37,10 @@ window.LIEN_KET = {
     {
       ten: "Công cụ AI mới (đang dùng thử)",
       ds: [
-        { ma: "vidseries", ten: "Vidseries", mo_ta: "Tự làm video ngắn AI cho mạng xã hội", url: "https://vidseries.com", gioi_thieu: false, hien: false, icon: "📱" },
-        { ma: "reelforge", ten: "ReelForge AI", mo_ta: "Video ngắn từ chủ đề/kịch bản, có giọng + phụ đề", url: "https://reelforgeai.io", gioi_thieu: false, hien: false, icon: "🎞️" },
-        { ma: "eziclip", ten: "Eziclip", mo_ta: "Trình dựng video cho AI agent", url: "https://www.eziclip.com", gioi_thieu: false, hien: false, icon: "🤖" },
-        { ma: "makebook", ten: "Makebook", mo_ta: "Viết và xuất bản ebook bằng AI", url: "https://www.makebook.fr", gioi_thieu: false, hien: false, icon: "📘" }
+        { ma: "vidseries", ten: "Vidseries", mo_ta: "Tự làm video ngắn AI cho mạng xã hội", url: "https://vidseries.com/?aff=wpNZwyx", gioi_thieu: true, icon: "📱" },
+        { ma: "reelforge", ten: "ReelForge AI", mo_ta: "Video ngắn từ chủ đề/kịch bản, có giọng + phụ đề", url: "https://reelforgeai.io/?aff=vwpoSwA", gioi_thieu: true, icon: "🎞️" },
+        { ma: "eziclip", ten: "Eziclip", mo_ta: "Trình dựng video cho AI agent", url: "https://www.eziclip.com", gioi_thieu: false, hien: false /* Affitor: dang cho Eziclip duyet 01/12 */, icon: "🤖" },
+        { ma: "makebook", ten: "Makebook", mo_ta: "Viết và xuất bản ebook bằng AI", url: "https://www.makebook.fr/?via=RKoOv6F", gioi_thieu: true, icon: "📘" }
       ]
     }
   ]
