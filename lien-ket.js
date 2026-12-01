@@ -28,7 +28,8 @@ window.LIEN_KET = {
     {
       ten: "Công cụ AI đang dùng",
       ds: [
-        { ma: "heygen", ten: "HeyGen", mo_ta: "Avatar AI nói tiếng Việt, làm video không cần quay", url: "https://www.heygen.com", gioi_thieu: false, icon: "🎬" },
+        { ma: "higgsfield", ten: "Higgsfield", mo_ta: "Tạo video và ảnh AI điện ảnh, thay mặt nhân vật", url: "https://higgsfield.ai", gioi_thieu: false, icon: "🎬" },
+        { ma: "topview", ten: "TopView", mo_ta: "Video quảng cáo AI từ link sản phẩm, avatar nói", url: "https://www.topview.ai", gioi_thieu: false, icon: "📺" },
         { ma: "capcut", ten: "CapCut", mo_ta: "Dựng video, phụ đề tự động", url: "https://www.capcut.com", gioi_thieu: false, icon: "✂️" },
         { ma: "elevenlabs", ten: "ElevenLabs", mo_ta: "Giọng đọc AI tự nhiên", url: "https://elevenlabs.io", gioi_thieu: false, icon: "🎙️" },
         { ma: "canva", ten: "Canva", mo_ta: "Thiết kế slide, ảnh, poster", url: "https://www.canva.com", gioi_thieu: false, icon: "🎨" }
