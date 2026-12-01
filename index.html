@@ -35,6 +35,10 @@ h2{font-size:13px;font-weight:800;color:var(--phu);text-transform:uppercase;lett
 .nhan{font-size:10.5px;font-weight:800;color:#9A6B00;background:#FFF4D6;border-radius:99px;padding:3px 8px;white-space:nowrap;flex:none}
 .mui{color:#9AA6BD;font-size:20px;flex:none}
 .ghi-chu{margin-top:28px;font-size:12.5px;color:var(--phu);line-height:1.6;text-align:center;background:#fff;border:1px dashed var(--vien);border-radius:14px;padding:12px 14px}
+.vd{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:-2px 0 14px}
+.vd figure{margin:0;background:#0F1B33;border-radius:14px;overflow:hidden}
+.vd video{display:block;width:100%;height:230px;object-fit:contain;background:#0F1B33}
+.vd figcaption{font-size:12px;color:#C9D4EA;padding:7px 10px;line-height:1.35}
 footer{text-align:center;font-size:12px;color:#8A94A8;margin-top:18px}
 </style>
 </head>
@@ -68,6 +72,13 @@ footer{text-align:center;font-size:12px;color:#8A94A8;margin-top:18px}
       var c = el("span", "chu"); c.appendChild(el("b", "", x.ten)); if (x.mo_ta) c.appendChild(el("span", "", x.mo_ta)); a.appendChild(c);
       if (x.gioi_thieu) { coGT = true; a.appendChild(el("span", "nhan", "Link giới thiệu")); }
       a.appendChild(el("span", "mui", "›")); s.appendChild(a);
+      if (x.video && x.video.length) {
+        var g = el("div", "vd");
+        x.video.forEach(function (v) { var f = el("figure"), vd = document.createElement("video");
+          vd.src = v.src; if (v.anh) vd.poster = v.anh; vd.controls = true; vd.playsInline = true; vd.preload = "none"; vd.setAttribute("aria-label", v.ten || x.ten);
+          f.appendChild(vd); if (v.ten) f.appendChild(el("figcaption", "", "🎬 " + v.ten + " — làm bằng " + x.ten)); g.appendChild(f); });
+        s.appendChild(g);
+      }
     });
     box.appendChild(s);
   });
