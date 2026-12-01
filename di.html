@@ -15,7 +15,7 @@
   var ma = (new URLSearchParams(location.search).get("ma") || location.pathname.replace(/^\/+|\/+$/g, "")).toLowerCase(), dich = null;
   (window.LIEN_KET.nhom || []).forEach(function (n) { n.ds.forEach(function (x) { if (x.ma === ma && x.hien !== false) dich = x.url; }); });
   if (dich) location.replace(dich);
-  else document.getElementById("tb").innerHTML = 'Không có link "' + ma.replace(/[<>&"]/g, "") + '". <a href="/">Xem tất cả link của Thầy Phong</a>';
+  else document.getElementById("tb").innerHTML = 'Không có link "' + ma.replace(/[<>&"]/g, "") + '". <a href="/">Xem tất cả link của Nhật Phong AI</a>';
 })();
 </script>
 </body>

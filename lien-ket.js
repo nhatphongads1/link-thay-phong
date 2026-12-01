@@ -7,8 +7,8 @@
      hien      : false = tạm ẩn (công cụ chưa dùng thử / chưa duyệt)
 */
 window.LIEN_KET = {
-  ten: "Thầy Phong",
-  mo_ta: "AI cho quý thầy cô · App, công cụ và hướng dẫn Thầy dùng mỗi ngày",
+  ten: "Nhật Phong AI",
+  mo_ta: "AI cho quý thầy cô · App, công cụ và hướng dẫn Nhật Phong AI dùng mỗi ngày",
   mang_xa_hoi: [
     { ten: "Facebook", url: "https://www.facebook.com/truongng.nhatphong/" },
     { ten: "TikTok", url: "https://www.tiktok.com/@nhatphong.lifeflow" },
@@ -17,16 +17,16 @@ window.LIEN_KET = {
   ],
   nhom: [
     {
-      ten: "App Thầy tự làm",
+      ten: "App Nhật Phong AI",
       ds: [
         { ma: "poster", ten: "Studio Poster Sản Phẩm", mo_ta: "1 ảnh sản phẩm → 10 poster bán hàng", url: "https://studio-poster-san-pham.vercel.app", icon: "🛍️" },
         { ma: "anh", ten: "Studio Ảnh Thương Hiệu", mo_ta: "Ảnh có tiêu đề đẹp cho bài đăng", url: "https://studio-anh-thuong-hieu.vercel.app", icon: "🖼️" },
         { ma: "thiep", ten: "Studio Thiệp Mời", mo_ta: "Thiệp mời sự kiện có ảnh khách mời", url: "https://studio-thiep-moi.vercel.app", icon: "💌" },
-        { ma: "cong-ai", ten: "Cổng AI Thầy Phong", mo_ta: "Tất cả app AI cho giáo viên", url: "https://cong-ai-thay-phong.vercel.app", icon: "🚪" }
+        { ma: "cong-ai", ten: "Cổng AI Nhật Phong", mo_ta: "Tất cả app AI cho giáo viên", url: "https://cong-ai-thay-phong.vercel.app", icon: "🚪" }
       ]
     },
     {
-      ten: "Công cụ AI Thầy dùng",
+      ten: "Công cụ AI đang dùng",
       ds: [
         { ma: "heygen", ten: "HeyGen", mo_ta: "Avatar AI nói tiếng Việt, làm video không cần quay", url: "https://www.heygen.com", gioi_thieu: false, icon: "🎬" },
         { ma: "capcut", ten: "CapCut", mo_ta: "Dựng video, phụ đề tự động", url: "https://www.capcut.com", gioi_thieu: false, icon: "✂️" },
@@ -35,7 +35,7 @@ window.LIEN_KET = {
       ]
     },
     {
-      ten: "Công cụ AI mới (Thầy đang dùng thử)",
+      ten: "Công cụ AI mới (đang dùng thử)",
       ds: [
         { ma: "vidseries", ten: "Vidseries", mo_ta: "Tự làm video ngắn AI cho mạng xã hội", url: "https://vidseries.com", gioi_thieu: false, hien: false, icon: "📱" },
         { ma: "reelforge", ten: "ReelForge AI", mo_ta: "Video ngắn từ chủ đề/kịch bản, có giọng + phụ đề", url: "https://reelforgeai.io", gioi_thieu: false, hien: false, icon: "🎞️" },
