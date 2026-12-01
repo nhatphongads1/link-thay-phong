@@ -29,7 +29,7 @@ window.LIEN_KET = {
     {
       ten: "Công cụ AI đang dùng",
       ds: [
-        { ma: "higgsfield", ten: "Higgsfield", mo_ta: "Tạo video và ảnh AI điện ảnh, thay mặt nhân vật", url: "https://higgsfield.ai", gioi_thieu: false, icon: "🎬",
+        { ma: "higgsfield", ten: "Higgsfield", mo_ta: "Tạo video và ảnh AI điện ảnh, thay mặt nhân vật", url: "https://higgsfield.ai?fpr=nhat-phong-c66a3e", gioi_thieu: true, icon: "🎬",
           video: [{ src: "video/higgsfield-uyen-nhi.mp4", anh: "video/higgsfield-uyen-nhi.jpg", ten: "Thay mặt nhân vật vào video mẫu" },
                   { src: "video/higgsfield-cap-doi.mp4", anh: "video/higgsfield-cap-doi.jpg", ten: "Video quảng cáo Giáng sinh" }] },
         { ma: "topview", ten: "TopView", mo_ta: "Video quảng cáo AI từ link sản phẩm, avatar nói", url: "https://www.topview.ai", gioi_thieu: false, icon: "📺" },
