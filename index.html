@@ -13,8 +13,9 @@
 <style>
 :root{--xanh:#1E5BD8;--xanh2:#3B7BFF;--dam:#0F3A99;--nhat:#EAF1FF;--chu:#0F1B33;--phu:#56627A;--vien:#DCE4F2;--nen:#F4F7FC}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Be Vietnam Pro",system-ui,sans-serif;color:var(--chu);background:linear-gradient(180deg,#0F3A99 0,#1E5BD8 210px,var(--nen) 210px);min-height:100vh}
-main{max-width:560px;margin:0 auto;padding:28px 16px 40px}
+body{font-family:"Be Vietnam Pro",system-ui,sans-serif;color:var(--chu);background:var(--nen);min-height:100vh}
+.bang-xanh{background:linear-gradient(160deg,#0F3A99,#1E5BD8 60%,#3B7BFF);border-radius:0 0 28px 28px;padding:32px 16px 26px}
+main{max-width:560px;margin:0 auto;padding:4px 16px 40px}
 .dau{text-align:center;color:#fff}
 .anh-dai-dien{width:92px;height:92px;border-radius:50%;margin:0 auto 12px;background:#fff;color:var(--xanh);display:grid;place-items:center;font-weight:900;font-size:40px;box-shadow:0 10px 30px rgba(0,0,0,.25);border:4px solid rgba(255,255,255,.6)}
 h1{font-size:26px;font-weight:900}
@@ -38,13 +39,13 @@ footer{text-align:center;font-size:12px;color:#8A94A8;margin-top:18px}
 </style>
 </head>
 <body>
+<header class="dau bang-xanh">
+  <div class="anh-dai-dien" aria-hidden="true">P</div>
+  <h1 id="ten">Thầy Phong</h1>
+  <p class="mo-ta" id="moTa"></p>
+  <nav class="mxh" id="mxh" aria-label="Mạng xã hội"></nav>
+</header>
 <main>
-  <header class="dau">
-    <div class="anh-dai-dien" aria-hidden="true">P</div>
-    <h1 id="ten">Thầy Phong</h1>
-    <p class="mo-ta" id="moTa"></p>
-    <nav class="mxh" id="mxh" aria-label="Mạng xã hội"></nav>
-  </header>
   <div id="nhom"></div>
   <p class="ghi-chu" id="ghiChu" hidden>Một số nút có nhãn <b>“Link giới thiệu”</b>: khi bạn mua qua link này, Thầy có thể nhận một khoản hoa hồng nhỏ từ hãng — <b>bạn không mất thêm phí</b>. Thầy chỉ giới thiệu công cụ Thầy đã dùng thật.</p>
   <footer>Trang do Nhật Phong tự làm</footer>
